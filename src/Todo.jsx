@@ -4,7 +4,7 @@ function Todo(props) {
   const [anc,SetAnc]=React.useState("entry")   
     
   function delTodoFn(id){
-        SetAnc("exit")
+        SetAnc("exit");
         setTimeout(()=>{
             props.deleteTodo(props.id)
         },1000)
